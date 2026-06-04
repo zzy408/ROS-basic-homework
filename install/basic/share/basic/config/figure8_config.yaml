@@ -1,0 +1,19 @@
+figure8_node:
+  ros__parameters:
+    # 乌龟线速度 (m/s)，控制乌龟前进的快慢
+    linear_velocity: 1.0
+
+    # 乌龟角速度大小 (rad/s)，控制乌龟转弯的快慢
+    # 实际运行时，第一个圆使用 +angular_velocity（左转），第二个圆使用 -angular_velocity（右转）
+    angular_velocity: 1.0
+
+    # 控制循环频率 (Hz)
+    loop_rate: 10.0
+
+    # 每个圆的半径 (m)，由 v/ω 计算：1.0 / 1.0 = 1.0m
+    # 仅作为记录，实际运动由线速度和角速度决定
+    circle_radius: 1.0
+
+    # 完成一个完整圆所需时间 (s)，由 2π/ω 计算：2 * 3.14159 / 1.0 ≈ 6.283s
+    # 仅作为记录，实际运动由角速度决定
+    circle_duration: 6.283

@@ -1,0 +1,37 @@
+running egg_info
+creating build/basic/basic.egg-info
+writing build/basic/basic.egg-info/PKG-INFO
+writing dependency_links to build/basic/basic.egg-info/dependency_links.txt
+writing entry points to build/basic/basic.egg-info/entry_points.txt
+writing requirements to build/basic/basic.egg-info/requires.txt
+writing top-level names to build/basic/basic.egg-info/top_level.txt
+writing manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+reading manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+writing manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+copying basic/basic_homework.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+copying basic/__init__.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+running install
+running install_lib
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+copying /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic/basic_homework.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+copying /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic/__init__.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+byte-compiling /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic/basic_homework.py to basic_homework.cpython-310.pyc
+byte-compiling /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index/packages
+copying resource/basic -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index/packages
+copying package.xml -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic
+creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic/config
+copying basic/figure8_config.yaml -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic/config
+running install_egg_info
+Copying build/basic/basic.egg-info to /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic-0.0.0-py3.10.egg-info
+running install_scripts
+Installing figure8_node script to /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/basic
+writing list of installed files to '/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/install.log'

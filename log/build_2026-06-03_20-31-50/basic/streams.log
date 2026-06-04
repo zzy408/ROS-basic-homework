@@ -1,0 +1,39 @@
+[0.248s] Invoking command in '/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic': PYTHONPATH=/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/basic build --build-base /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build install --record /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/install.log --single-version-externally-managed install_data
+[0.337s] running egg_info
+[0.337s] creating build/basic/basic.egg-info
+[0.337s] writing build/basic/basic.egg-info/PKG-INFO
+[0.338s] writing dependency_links to build/basic/basic.egg-info/dependency_links.txt
+[0.338s] writing entry points to build/basic/basic.egg-info/entry_points.txt
+[0.338s] writing requirements to build/basic/basic.egg-info/requires.txt
+[0.338s] writing top-level names to build/basic/basic.egg-info/top_level.txt
+[0.338s] writing manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+[0.338s] reading manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+[0.339s] writing manifest file 'build/basic/basic.egg-info/SOURCES.txt'
+[0.339s] running build
+[0.339s] running build_py
+[0.339s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build
+[0.339s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib
+[0.339s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+[0.339s] copying basic/basic_homework.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+[0.339s] copying basic/__init__.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic
+[0.339s] running install
+[0.339s] running install_lib
+[0.339s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+[0.340s] copying /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic/basic_homework.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+[0.340s] copying /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build/lib/basic/__init__.py -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic
+[0.340s] byte-compiling /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic/basic_homework.py to basic_homework.cpython-310.pyc
+[0.340s] byte-compiling /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic/__init__.py to __init__.cpython-310.pyc
+[0.340s] running install_data
+[0.340s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index
+[0.340s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index
+[0.340s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index/packages
+[0.340s] copying resource/basic -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/ament_index/resource_index/packages
+[0.340s] copying package.xml -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic
+[0.340s] creating /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic/config
+[0.340s] copying basic/figure8_config.yaml -> /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/share/basic/config
+[0.340s] running install_egg_info
+[0.341s] Copying build/basic/basic.egg-info to /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages/basic-0.0.0-py3.10.egg-info
+[0.341s] running install_scripts
+[0.349s] Installing figure8_node script to /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/basic
+[0.350s] writing list of installed files to '/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/install.log'
+[0.359s] Invoked command in '/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic' returned '0': PYTHONPATH=/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/install/basic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/basic build --build-base /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/build install --record /home/zhuziyuan/learn/ROS2_for_learning/ros2_learning/homework/basic/build/basic/install.log --single-version-externally-managed install_data

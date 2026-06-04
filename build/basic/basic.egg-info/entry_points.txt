@@ -1,0 +1,3 @@
+[console_scripts]
+figure8_node = src.basic_homework:main
+
